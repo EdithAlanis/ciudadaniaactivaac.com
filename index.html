@@ -27,4 +27,264 @@
 <h3>CIUDADANÍA ACTIVA</h3>
 <p>Por la transformación democrática en México</p>
 <p>La democracia no se delega, se ejerce.</p></section>
-<section id="inscribirse"><div class="eyebrow">Registro ciudadano</div><h2>Inscribirse</h2><p>Se admiten registros de cualquier país. Los datos serán opcionales salvo el correo electrónico y el consentimiento. Cada registro confirmado recibirá un folio consecutivo a partir del 000051 y una carta de bienvenida firmada por el Comité Organizador.</p><div class="notice" role="status">Inscripciones próximamente. Este formulario es una vista previa; no recibe ni almacena datos.</div><div class="panel"><fieldset disabled><div class="formgrid"><label>Apellido paterno<input type="text"></label><label>Apellido materno<input type="text"></label><label>Nombre(s)<input type="text"></label><label>Teléfono de contacto<input type="tel"></label><label>Correo electrónico<input type="email"><small>Favor de colocar su email, para que reciba la carta de bienvenida.</small></label><label>País donde radica<input type="text"></label><label>Estado, provincia o región<input type="text"></label><label>Municipio<input type="text"></label><label>¿A qué ramo se dedica?<input type="text"></label><label>Nombre de la empresa en la que trabaja<input type="text"></label><label>Edad<input type="number"></label><label>Género<select><option>Seleccionar</option><option>Femenino</option><option>Masculino</option><option>Otro</option><option>Prefiero no responder</option></select></label><label class="wide"><input type="checkbox"> He leído el aviso de privacidad y autorizo el tratamiento de mis datos para gestionar mi inscripción.</label><div class="wide"><button disabled>Enviar</button></div></div></fieldset></div></section><section id="privacidad"><h2>Aviso de privacidad y contacto</h2><p>Información institucional pendiente de incorporación antes de abrir las inscripciones.</p></section><footer>CIUDADANÍA ACTIVA A.C. · Por la transformación democrática en México<br><a href="#privacidad">Privacidad</a></footer></body></html>
+<section id="inscribirse"><section id="inscribirse">
+
+<div class="eyebrow">Registro ciudadano</div>
+
+<h2>Inscribirse</h2>
+
+<p>
+Se admiten registros de cualquier país.
+Los datos son opcionales, salvo el correo
+electrónico y el consentimiento.
+Cada inscripción confirmada recibirá un folio
+consecutivo y una carta de bienvenida firmada
+por el Comité Organizador.
+</p>
+
+<div class="panel">
+
+<form id="formularioRegistro">
+
+<fieldset id="camposRegistro" disabled>
+
+<div class="formgrid">
+
+<label>Apellido paterno
+<input type="text" name="paterno">
+</label>
+
+<label>Apellido materno
+<input type="text" name="materno">
+</label>
+
+<label>Nombre(s)
+<input type="text" name="nombre">
+</label>
+
+<label>Teléfono de contacto
+<input type="tel" name="telefono">
+</label>
+
+<label>Correo electrónico
+<input type="email" name="email" required>
+<small>
+Favor de colocar su email, para que reciba
+la carta de bienvenida.
+</small>
+</label>
+
+<label>País donde radica
+<input type="text" name="pais">
+</label>
+
+<label>Estado, provincia o región
+<input type="text" name="estado">
+</label>
+
+<label>Municipio o ciudad
+<input type="text" name="municipio">
+</label>
+
+<label>¿A qué ramo se dedica?
+<input type="text" name="ramo">
+</label>
+
+<label>Nombre de la empresa en la que trabaja
+<input type="text" name="empresa">
+</label>
+
+<label>Edad
+<input type="number" name="edad" min="18" max="120">
+</label>
+
+<label>Género
+<select name="genero">
+<option value="">Seleccionar</option>
+<option>Femenino</option>
+<option>Masculino</option>
+<option>Otro</option>
+<option>Prefiero no responder</option>
+</select>
+</label>
+
+<label class="wide">
+<input type="checkbox" name="consentimiento" required>
+He leído el aviso de privacidad y autorizo
+el tratamiento de mis datos personales
+para gestionar mi inscripción y recibir
+mi carta de bienvenida.
+</label>
+
+<div class="wide">
+<button type="submit" id="botonEnviar">
+Enviar inscripción
+</button>
+</div>
+
+</div>
+</fieldset>
+</form>
+
+<div id="resultado" class="notice" role="status">
+Inscripciones pendientes de activación.
+</div>
+
+</div>
+</section>
+
+<section id="privacidad">
+
+<h2>Aviso de privacidad y contacto</h2>
+
+<p>
+Los datos personales serán utilizados para
+gestionar las inscripciones, asignar un número
+de registro y enviar la carta de bienvenida.
+</p>
+
+<p>
+La participación es libre y voluntaria.
+La información personal no será publicada
+en este sitio web.
+</p>
+
+<p>
+El aviso de privacidad integral y los medios
+de contacto del responsable se incorporarán
+antes de abrir las inscripciones.
+</p>
+
+</section>
+
+<footer>
+
+CIUDADANÍA ACTIVA A.C.
+<br>
+Por la transformación democrática en México
+<br><br>
+
+La democracia no se delega, se ejerce.
+
+<br><br>
+
+<a href="#privacidad">Aviso de privacidad</a>
+
+</footer>
+
+<script>
+
+const URL_REGISTRO =
+"https://script.google.com/macros/s/AKfycbyJ1JYZbESzVTnZQoHtSOuVCaYJ-m9WdhEAYNA3ZQs6Mk5bAlmg7T0EpcwaiZ3BIN49xQ/exec";
+
+const INSCRIPCIONES_ACTIVAS = false;
+
+const formulario =
+document.getElementById("formularioRegistro");
+
+const boton =
+document.getElementById("botonEnviar");
+
+const resultado =
+document.getElementById("resultado");
+
+if (INSCRIPCIONES_ACTIVAS) {
+
+document.getElementById("camposRegistro").disabled = false;
+
+resultado.textContent =
+"Complete sus datos para realizar su inscripción.";
+
+}
+
+formulario.addEventListener("submit", async function(e) {
+
+e.preventDefault();
+
+if (!INSCRIPCIONES_ACTIVAS) {
+return;
+}
+
+boton.disabled = true;
+boton.textContent = "Procesando inscripción...";
+
+resultado.textContent =
+"Estamos procesando su inscripción.";
+
+const datos = Object.fromEntries(
+new FormData(formulario).entries()
+);
+
+datos.consentimiento =
+formulario.elements.consentimiento.checked;
+
+try {
+
+const respuesta = await fetch(URL_REGISTRO, {
+
+method: "POST",
+
+headers: {
+"Content-Type": "text/plain;charset=utf-8"
+},
+
+body: JSON.stringify(datos)
+
+});
+
+const registro = await respuesta.json();
+
+if (!registro.correcto) {
+
+throw new Error(
+registro.mensaje || "No se pudo completar el registro."
+);
+
+}
+
+resultado.replaceChildren();
+
+const titulo = document.createElement("h2");
+titulo.textContent = "Inscripción realizada correctamente";
+resultado.appendChild(titulo);
+
+const numero = document.createElement("h2");
+numero.style.color = "#B79530";
+numero.textContent = "Folio: " + registro.folio;
+resultado.appendChild(numero);
+
+const mensaje = document.createElement("p");
+
+mensaje.textContent = registro.cartaEnviada
+? "Su carta de bienvenida ha sido enviada a su correo electrónico."
+: "Su inscripción fue registrada. La carta está pendiente de envío.";
+
+resultado.appendChild(mensaje);
+
+const firma = document.createElement("p");
+
+firma.textContent =
+"Atentamente, Comité Organizador de Ciudadanía Activa A.C.";
+
+resultado.appendChild(firma);
+
+formulario.reset();
+
+} catch (error) {
+
+resultado.textContent =
+"No fue posible confirmar el resultado. Contacte al Comité Organizador antes de intentar nuevamente.";
+
+} finally {
+
+boton.disabled = false;
+boton.textContent = "Enviar inscripción";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
