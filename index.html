@@ -1,6 +1,6 @@
 <!doctype html><html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ciudadanía Activa A.C.</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="./"><img src="logo.svg" alt=""> CIUDADANÍA ACTIVA A.C.</a><nav><a href="./#nosotros">Quiénes somos</a><a href="./#mision">Misión y visión</a><a href="./#manifiesto">Manifiesto</a><a href="./#inscribirse">Inscribirse</a></nav></header>
-<div class="hero"><img src="logo.svg" alt="Emblema de unión ciudadana"><p class="eyebrow">Por la transformación democrática en México</p><h1>CIUDADANÍA ACTIVA A.C.</h1><p class="lead">¡México necesita que nos unamos!</p><p>La democracia no se delega, se ejerce.</p><a class="btn" href="#inscribirse">Inscribirse</a></div>
+<header><a class="brand" href="./"><img src="logo.svg" alt=""> CIUDADANÍA ACTIVA A.C.</a><nav><a href="./#nosotros">Quiénes somos</a><a href="./#mision">Misión y visión</a><a href="./#manifiesto">Manifiesto</a><a href="./#inscribirse">Inscribirse</a><a href="#posada" style="color:#B79530;font-weight:bold">POSADA 2026</a></nav></header>
+<div class="hero"><img src="logo.svg" alt="Emblema de unión ciudadana"><p class="eyebrow">Por la transformación democrática en México</p><h1>CIUDADANÍA ACTIVA A.C.</h1><p class="lead">¡México necesita que nos unamos!</p><p>La democracia no se delega, se ejerce.</p><a class="btn" href="#inscribirse">Inscribirse</a> <a class="btn" href="#posada">Confirmar asistencia a la posada</a></div>
 <section id="nosotros"><div class="eyebrow">Nuestra identidad</div><h2>¿Quiénes somos?</h2><p class="lead">Ciudadanía Activa A.C. es una iniciativa de organización y participación ciudadana orientada a fortalecer la cultura democrática, la responsabilidad social, el diálogo plural y la colaboración entre los diferentes sectores de la sociedad mexicana.</p><div class="columns" id="mision"><article class="panel"><h3>Nuestra misión</h3><p>Promover la participación ciudadana informada, responsable y organizada, mediante espacios de diálogo, colaboración y generación de propuestas que contribuyan al fortalecimiento democrático de México, la justicia, la legalidad y el bienestar social.</p></article><article class="panel"><h3>Nuestra visión</h3><p>Consolidar una organización ciudadana de alcance nacional, plural, incluyente y comprometida con el fortalecimiento de las instituciones democráticas y la participación de la ciudadanía.</p></article><article class="panel"><h3>Nuestros valores</h3><p>Democracia · Libertad · Justicia · Legalidad · Honestidad · Transparencia · Pluralidad · Igualdad · Responsabilidad social · Respeto.</p></article></div></section>
 <section class="manifest" id="manifiesto"><div class="eyebrow">Nuestro manifiesto</div><h3>MANIFIESTO A LA SOCIEDAD JALISCIENSE</h3>
 <h3>¡México necesita que nos unamos!</h3>
@@ -27,264 +27,36 @@
 <h3>CIUDADANÍA ACTIVA</h3>
 <p>Por la transformación democrática en México</p>
 <p>La democracia no se delega, se ejerce.</p></section>
-<section id="inscribirse"><section id="inscribirse">
-
-<div class="eyebrow">Registro ciudadano</div>
-
-<h2>Inscribirse</h2>
-
-<p>
-Se admiten registros de cualquier país.
-Los datos son opcionales, salvo el correo
-electrónico y el consentimiento.
-Cada inscripción confirmada recibirá un folio
-consecutivo y una carta de bienvenida firmada
-por el Comité Organizador.
-</p>
-
-<div class="panel">
-
-<form id="formularioRegistro">
-
-<fieldset id="camposRegistro" disabled>
-
-<div class="formgrid">
-
-<label>Apellido paterno
-<input type="text" name="paterno">
-</label>
-
-<label>Apellido materno
-<input type="text" name="materno">
-</label>
-
-<label>Nombre(s)
-<input type="text" name="nombre">
-</label>
-
-<label>Teléfono de contacto
-<input type="tel" name="telefono">
-</label>
-
-<label>Correo electrónico
-<input type="email" name="email" required>
-<small>
-Favor de colocar su email, para que reciba
-la carta de bienvenida.
-</small>
-</label>
-
-<label>País donde radica
-<input type="text" name="pais">
-</label>
-
-<label>Estado, provincia o región
-<input type="text" name="estado">
-</label>
-
-<label>Municipio o ciudad
-<input type="text" name="municipio">
-</label>
-
-<label>¿A qué ramo se dedica?
-<input type="text" name="ramo">
-</label>
-
-<label>Nombre de la empresa en la que trabaja
-<input type="text" name="empresa">
-</label>
-
-<label>Edad
-<input type="number" name="edad" min="18" max="120">
-</label>
-
-<label>Género
-<select name="genero">
-<option value="">Seleccionar</option>
-<option>Femenino</option>
-<option>Masculino</option>
-<option>Otro</option>
-<option>Prefiero no responder</option>
-</select>
-</label>
-
-<label class="wide">
-<input type="checkbox" name="consentimiento" required>
-He leído el aviso de privacidad y autorizo
-el tratamiento de mis datos personales
-para gestionar mi inscripción y recibir
-mi carta de bienvenida.
-</label>
-
-<div class="wide">
-<button type="submit" id="botonEnviar">
-Enviar inscripción
-</button>
-</div>
-
-</div>
-</fieldset>
-</form>
-
-<div id="resultado" class="notice" role="status">
-Inscripciones pendientes de activación.
-</div>
-
-</div>
-</section>
-
-<section id="privacidad">
-
-<h2>Aviso de privacidad y contacto</h2>
-
-<p>
-Los datos personales serán utilizados para
-gestionar las inscripciones, asignar un número
-de registro y enviar la carta de bienvenida.
-</p>
-
-<p>
-La participación es libre y voluntaria.
-La información personal no será publicada
-en este sitio web.
-</p>
-
-<p>
-El aviso de privacidad integral y los medios
-de contacto del responsable se incorporarán
-antes de abrir las inscripciones.
-</p>
-
-</section>
-
-<footer>
-
-CIUDADANÍA ACTIVA A.C.
-<br>
-Por la transformación democrática en México
-<br><br>
-
-La democracia no se delega, se ejerce.
-
-<br><br>
-
-<a href="#privacidad">Aviso de privacidad</a>
-
-</footer>
-
+<section id="inscribirse"><div class="eyebrow">Registro ciudadano</div><h2>Inscribirse</h2><p>Se admiten registros de cualquier país. Los datos son opcionales salvo el correo electrónico y el consentimiento. Cada registro confirmado recibirá un folio consecutivo a partir del 000051 y una carta de bienvenida firmada por el Comité Organizador.</p>
+<div class="panel"><form id="formularioRegistro"><div class="formgrid">
+<label>Apellido paterno<input type="text" name="paterno" maxlength="250"></label>
+<label>Apellido materno<input type="text" name="materno" maxlength="250"></label>
+<label>Nombre(s)<input type="text" name="nombre" maxlength="250"></label>
+<label>Teléfono de contacto<input type="tel" name="telefono" maxlength="250"></label>
+<label>Correo electrónico<input type="email" name="email" required><small>Favor de colocar su email, para que reciba la carta de bienvenida.</small></label>
+<label>País donde radica<input type="text" name="pais" maxlength="250"></label>
+<label>Estado, provincia o región<input type="text" name="estado" maxlength="250"></label>
+<label>Municipio o ciudad<input type="text" name="municipio" maxlength="250"></label>
+<label>¿A qué ramo se dedica?<input type="text" name="ramo" maxlength="250"></label>
+<label>Nombre de la empresa en la que trabaja<input type="text" name="empresa" maxlength="250"></label>
+<label>Edad<input type="number" name="edad" min="18" max="120"></label>
+<label>Género<select name="genero"><option value="">Seleccionar</option><option>Femenino</option><option>Masculino</option><option>Otro</option><option>Prefiero no responder</option></select></label>
+<label class="wide"><input type="checkbox" name="consentimiento" required> He leído el aviso de privacidad y autorizo el tratamiento de mis datos para gestionar mi inscripción y recibir mi carta de bienvenida.</label>
+<div class="wide"><button type="submit">Enviar inscripción</button></div></div></form><div id="resultado" class="notice" role="status" aria-live="polite"></div></div></section>
+<section id="posada"><div class="panel" style="background:#101C28;color:#F5EBD3;text-align:center;padding:2rem;border-radius:12px"><div style="color:#D4AF37;font-size:2rem" aria-hidden="true">✦ ❄ ✦</div><div class="eyebrow" style="color:#D4AF37">CIUDADANÍA ACTIVA A.C.</div><h2 style="color:#D4AF37">POSADA NAVIDEÑA 2026</h2><h3 style="color:#fff">10 de diciembre</h3><p>Confirmación de asistencia y donaciones</p></div>
+<p>Para responder deberá estar previamente inscrito y contar con su número de inscripción. <a href="#inscribirse">Si aún no cuenta con un número, inscríbase aquí.</a></p>
+<div class="panel"><form id="formularioPosada"><div class="formgrid"><label class="wide">Número de inscripción<input name="folio" type="text" inputmode="numeric" pattern="[0-9]{1,9}" placeholder="000051" required></label>
+<div class="wide"><h3>¿Asistirá a la posada del día 10 de diciembre?</h3><label style="display:block"><input style="width:auto" type="radio" name="asistencia" value="SI" required> Sí asistiré.</label><label style="display:block"><input style="width:auto" type="radio" name="asistencia" value="NO"> No asistiré.</label></div>
+<label class="wide">Donaré a la posada lo siguiente:<textarea name="donacion" rows="4" maxlength="1000" style="width:100%;padding:12px;box-sizing:border-box" placeholder="Indique qué desea donar y la cantidad."></textarea><small>Las donaciones son voluntarias. No incluya datos bancarios ni personales.</small></label>
+<div class="wide" id="verificacionPosada" hidden><label>Código de confirmación recibido en su correo<input name="codigo" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code"></label></div>
+<div class="wide"><button type="submit">Enviar</button></div></div></form><div id="resultadoPosada" class="notice" role="status" aria-live="polite">Para proteger su registro, se solicitará un código de confirmación enviado al correo registrado.</div><p style="text-align:center">¡Gracias por su participación y generosidad!<br><strong>COMITÉ ORGANIZADOR</strong></p></div></section>
+<section id="privacidad"><h2>Aviso de privacidad y contacto</h2><p>Los datos personales serán utilizados para gestionar las inscripciones, asignar un número de registro, enviar la carta de bienvenida y organizar la posada cuando usted responda la encuesta.</p><p>La participación y las donaciones son voluntarias. La información personal no será publicada en este sitio web.</p><p>El aviso de privacidad integral y los medios de contacto del responsable están pendientes de incorporación.</p></section>
+<footer>CIUDADANÍA ACTIVA A.C. · Por la transformación democrática en México<br>La democracia no se delega, se ejerce.<br><a href="#privacidad">Privacidad</a></footer>
 <script>
-
-const URL_REGISTRO =
-"https://script.google.com/macros/s/AKfycbyJ1JYZbESzVTnZQoHtSOuVCaYJ-m9WdhEAYNA3ZQs6Mk5bAlmg7T0EpcwaiZ3BIN49xQ/exec";
-
-const INSCRIPCIONES_ACTIVAS = true;
-
-const formulario =
-document.getElementById("formularioRegistro");
-
-const boton =
-document.getElementById("botonEnviar");
-
-const resultado =
-document.getElementById("resultado");
-
-if (INSCRIPCIONES_ACTIVAS) {
-
-document.getElementById("camposRegistro").disabled = false;
-
-resultado.textContent =
-"Complete sus datos para realizar su inscripción.";
-
-}
-
-formulario.addEventListener("submit", async function(e) {
-
-e.preventDefault();
-
-if (!INSCRIPCIONES_ACTIVAS) {
-return;
-}
-
-boton.disabled = true;
-boton.textContent = "Procesando inscripción...";
-
-resultado.textContent =
-"Estamos procesando su inscripción.";
-
-const datos = Object.fromEntries(
-new FormData(formulario).entries()
-);
-
-datos.consentimiento =
-formulario.elements.consentimiento.checked;
-
-try {
-
-const respuesta = await fetch(URL_REGISTRO, {
-
-method: "POST",
-
-headers: {
-"Content-Type": "text/plain;charset=utf-8"
-},
-
-body: JSON.stringify(datos)
-
-});
-
-const registro = await respuesta.json();
-
-if (!registro.correcto) {
-
-throw new Error(
-registro.mensaje || "No se pudo completar el registro."
-);
-
-}
-
-resultado.replaceChildren();
-
-const titulo = document.createElement("h2");
-titulo.textContent = "Inscripción realizada correctamente";
-resultado.appendChild(titulo);
-
-const numero = document.createElement("h2");
-numero.style.color = "#B79530";
-numero.textContent = "Folio: " + registro.folio;
-resultado.appendChild(numero);
-
-const mensaje = document.createElement("p");
-
-mensaje.textContent = registro.cartaEnviada
-? "Su carta de bienvenida ha sido enviada a su correo electrónico."
-: "Su inscripción fue registrada. La carta está pendiente de envío.";
-
-resultado.appendChild(mensaje);
-
-const firma = document.createElement("p");
-
-firma.textContent =
-"Atentamente, Comité Organizador de Ciudadanía Activa A.C.";
-
-resultado.appendChild(firma);
-
-formulario.reset();
-
-} catch (error) {
-
-resultado.textContent =
-"No fue posible confirmar el resultado. Contacte al Comité Organizador antes de intentar nuevamente.";
-
-} finally {
-
-boton.disabled = false;
-boton.textContent = "Enviar inscripción";
-
-}
-
-});
-
-</script>
-
-</body>
-</html>
+const URL_REGISTRO="https://script.google.com/macros/s/AKfycbyJ1JYZbESzVTnZQoHtSOuVCaYJ-m9WdhEAYNA3ZQs6Mk5bAlmg7T0EpcwaiZ3BIN49xQ/exec";
+async function enviarDatos(datos){const r=await fetch(URL_REGISTRO,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(datos)});return await r.json();}
+const f=document.getElementById("formularioRegistro");
+f.addEventListener("submit",async e=>{e.preventDefault();const b=f.querySelector("button"),r=document.getElementById("resultado");b.disabled=true;r.textContent="Procesando inscripción...";try{const datos=Object.fromEntries(new FormData(f));datos.consentimiento=f.elements.consentimiento.checked;const x=await enviarDatos(datos);if(!x.correcto){r.textContent=x.mensaje;return;}r.textContent="Inscripción realizada correctamente. Folio: "+x.folio+". "+(x.cartaEnviada?"Su carta de bienvenida ha sido enviada a su correo electrónico.":"Su carta está pendiente de envío.");f.reset();}catch(err){r.textContent="No fue posible confirmar el resultado. Revise su correo antes de volver a intentar.";}finally{b.disabled=false;}});
+const p=document.getElementById("formularioPosada"),v=document.getElementById("verificacionPosada");let pendiente=false;
+p.addEventListener("submit",async e=>{e.preventDefault();const b=p.querySelector("button"),r=document.getElementById("resultadoPosada");b.disabled=true;r.textContent="Procesando...";try{const datos=Object.fromEntries(new FormData(p));datos.accion=pendiente?"posada_confirmar":"posada_codigo";const x=await enviarDatos(datos);r.textContent=x.mensaje||"No se pudo confirmar la respuesta.";if(x.correcto&&!pendiente){pendiente=true;v.hidden=false;p.elements.codigo.required=true;b.textContent="Confirmar y enviar";p.elements.folio.readOnly=true;p.elements.codigo.focus();}else if(x.correcto&&pendiente){p.reset();v.hidden=true;p.elements.codigo.required=false;p.elements.folio.readOnly=false;pendiente=false;b.textContent="Enviar";}}catch(err){r.textContent="No fue posible confirmar el resultado. Intente nuevamente.";}finally{b.disabled=false;}});
+</script></body></html>
